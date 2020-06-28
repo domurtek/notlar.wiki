@@ -1,0 +1,18 @@
+Chocolatey Kurulumu
+
+PowerShell’i yönetici modunda açın ve aşağıdaki komutu çalıştırın:
+
+Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
+
+Chocolatey Paketleri Kurulumu
+
+PowerShell’i yönetici modunda açın ve aşağıdaki komutu çalıştırın, gelen uyarıyı “a” seçerek onaylayın:
+
+choco install git nodejs dotnetcore-sdk vscode android-sdk notepadplusplus
+
+Node.js Paketleri Kurulumu
+
+PowerShell’i yönetici modunda açın ve aşağıdaki komutu çalıştırın:
+
+npm i –g @angular/cli @ionic/cli cordova cordova-res gradle
+
