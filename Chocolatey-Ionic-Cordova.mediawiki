@@ -8,7 +8,7 @@ Chocolatey Paketleri Kurulumu
 
 PowerShell’i yönetici modunda açın ve aşağıdaki komutu çalıştırın, gelen uyarıyı “a” seçerek onaylayın:
 
-choco install git nodejs dotnetcore-sdk vscode android-sdk notepadplusplus
+choco install 7zip adobereader vlc microsoft-edge notepadplusplus vscode vscode-powershell postman github-desktop putty winscp git nodejs dotnetfx dotnetcore-sdk dotnetcore-windowshosting dotnetcore-runtime dotnetcore webdeploy urlrewrite redis-64 android-sdk gradle python php php-manager golang sql-server-management-studio mongodb mysql postgresql vscode-csharp vscode-python vscode-intellicode vscode-tslint vscode-icons pgadmin4 visualstudio2019enterprise resharper sql-server-2019
 
 Node.js Paketleri Kurulumu
 
